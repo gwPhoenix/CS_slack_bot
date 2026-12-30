@@ -1,0 +1,1001 @@
+﻿text,ground_truth,predictions,is_hit,latency_sec
+can i file a consumer reclamation against your company?,complaint,['complaint'],1,0.11563670006580651
+can uhelp me lodge a customer complaint agazinst ur company,complaint,['complaint'],1,0.143008999992162
+"i have got to unsubscribe to the newsletter, how do i do it?",newsletter_subscription,['newsletter_subscription'],1,0.13986769993789494
+need assistance to download my invoice from <person_name>,get_invoice,['get_invoice'],1,0.14765379996970296
+i need assistance to talk to an operator,contact_human_agent,['contact_human_agent'],1,0.164742499939166
+download invoice from <person_name>,get_invoice,['get_invoice'],1,0.14823629998136312
+wanna switcj to the pro account i need help,switch_account,['switch_account'],1,0.14741119998507202
+i dont know how i can purcase some items,place_order,['place_order'],1,0.1325110999168828
+can i send feedback for a service?,review,['review'],1,0.3418305000523105
+i want information about cancel my newsletter subscription,newsletter_subscription,['newsletter_subscription'],1,0.14265659998636693
+"i want to locate the invoice <order_number> , i need assistance",check_invoice,['get_invoice'],0,0.13875560008455068
+i don't knos how to check when my package is going to arrive,delivery_period,['delivery_period'],1,0.13907220005057752
+help solving a trouble with online payment,payment_issue,['payment_issue'],1,0.12696630007121712
+i dont know how i can see ur reimbursement policy,check_refund_policy,['check_refund_policy'],1,0.23322950000874698
+tell me about a shipping address modification,change_shipping_address,['change_shipping_address'],1,0.1918932000407949
+i am calling to see what delivery methods are available,delivery_options,['delivery_options'],1,0.17559280002024025
+i need help speaking with customer support,contact_customer_service,['contact_customer_service'],1,0.26286240003537387
+where can i report problems with online payment,payment_issue,['payment_issue'],1,0.17724059999454767
+can you help me using the pro profile?,switch_account,['switch_account'],1,0.17633379995822906
+i have problems with the termination of a <account_type> account,delete_account,['delete_account'],1,0.1618173000169918
+"i have to check the early exit fee, i need assistance",check_cancellation_fee,['check_cancellation_fee'],1,0.22621029999572784
+"i need to receive your company newsletter, how can i do it?",newsletter_subscription,['newsletter_subscription'],1,0.17055420007091016
+i need help to see what shipping methods i have,delivery_options,['delivery_options'],1,0.14901160006411374
+"i need to call goddamn customer support, help me",contact_customer_service,['contact_customer_service'],1,0.14562850003130734
+i have to see what hours i can call customer support,contact_customer_service,['contact_customer_service'],1,0.1850635000737384
+what do i have to do to use the gold profile?,switch_account,['switch_account'],1,0.1412899000570178
+i try to seehow long it takes for my package to arrive,delivery_period,['delivery_period'],1,0.1603880999609828
+i want to recover my account password,recover_password,['recover_password'],1,0.14393519994337112
+modify pro account,edit_account,['edit_account'],1,0.1414744999492541
+can you help me closing a standard account?,delete_account,['delete_account'],1,0.16990620002616197
+locate order <order_number>,track_order,['change_order'],0,0.17623640003148466
+help me modifying purchase <order_number>,change_order,['change_order'],1,0.16139920009300113
+need help to see the eta of the purchase <order_number>,track_order,['track_order'],1,0.15097189997322857
+i want to shop a few of your product,place_order,['place_order'],1,0.12107229989487678
+how to inform of an issue with a registration?,registration_problems,['registration_problems'],1,0.12425719993188977
+i cannot contact an assistant,contact_human_agent,['contact_human_agent'],1,0.11022529995534569
+i don't know how i can create a <account_type> account for my dad,create_account,['create_account'],1,0.11002570006530732
+submitting product review,review,['review'],1,0.09915620007086545
+i do not know what i need to do to contact someone,contact_human_agent,['contact_human_agent'],1,0.10594049992505461
+i want help to file a customer complaint,complaint,['complaint'],1,0.10594799998216331
+where can i make a consumer complaint against your business?,complaint,['complaint'],1,0.11119780002627522
+"i have got to subscribe to the company newsletter, help me",newsletter_subscription,['newsletter_subscription'],1,0.12243280000984669
+can ya help me informing of problems with online payment,payment_issue,['payment_issue'],1,0.11146679997909814
+"i have got to track the restitution, how can i do it?",track_refund,['get_refund'],0,0.13165550003759563
+help me to restore my password,recover_password,['recover_password'],1,0.14174069999717176
+i don't know how to check the damn termination penalty,check_cancellation_fee,['check_cancellation_fee'],1,0.1740002998849377
+i am trying to check what delivery methods are available,delivery_options,['delivery_options'],1,0.1644649999216199
+i want assistance to talk to a human agent,contact_human_agent,['contact_human_agent'],1,0.14314639999065548
+would it be possible to inform of damn errors with payments?,payment_issue,['payment_issue'],1,0.1349709000205621
+i am looking for information about my key reset,recover_password,['recover_password'],1,0.12957089999690652
+how do i cyat with a person,contact_human_agent,['contact_human_agent'],1,0.17047939996700734
+i want assisyance to see how soon can i expect my product,delivery_period,['delivery_period'],1,0.1616043000249192
+i have an erroor trying to change the address,change_shipping_address,['change_shipping_address'],1,0.153134600026533
+give me information about updating my delivery address,change_shipping_address,['change_shipping_address'],1,0.1826283000409603
+is it possible to give a quick look at the invoice <order_number>,check_invoice,['check_invoice'],1,0.16282359999604523
+i do not know what i neerd to do to download my bill <order_number>,get_invoice,['get_invoice'],1,0.16035240003839135
+show me purchase <order_number> status,track_order,['track_order'],1,0.20833020005375147
+there are issues setting up the new shipping address,set_up_shipping_address,['change_shipping_address'],0,0.15990239998791367
+i am trying to retrieve the password of my account,recover_password,['recover_password'],1,0.16825940005946904
+i want assistance to check how soon can i expect the package,delivery_period,['delivery_period'],1,0.17429410002660006
+get invoice from november,get_invoice,['get_invoice'],1,0.16961480001918972
+i do not know what i need to d to download the bill <order_number>,get_invoice,['get_invoice'],1,0.17501870007254183
+need help to check how soon can i expect my parcel,delivery_period,['delivery_period'],1,0.2317812000401318
+i cant notify of issues with signup,registration_problems,['registration_problems'],1,0.1829519000602886
+"i want to receive the fucking corporate newsletter, help me",newsletter_subscription,['newsletter_subscription'],1,0.15911370003595948
+help me download the invoice <order_number>,get_invoice,['get_invoice'],1,0.15708740008994937
+can i check how long reimbursements usually take,check_refund_policy,['check_refund_policy'],1,0.17073510005138814
+can you help me see when my order is going to arrive?,delivery_period,['delivery_period'],1,0.1331727000651881
+help me to see how long it takes for the article to arrive,delivery_period,['delivery_period'],1,0.1521735000424087
+help me use the freemium profile,switch_account,['switch_account'],1,0.15649819991085678
+i want assistance notifying of an error with online payment,payment_issue,['payment_issue'],1,0.16876480006612837
+i need help closing a platinum account,delete_account,['delete_account'],1,0.13708460005000234
+there is a problem submitting the secondary delivery address,set_up_shipping_address,['set_up_shipping_address'],1,0.1587129000108689
+is it possible to locate my bill from <person_name>,check_invoice,['check_invoice'],1,0.1726706000044942
+help to get my invoices from <person_name>,get_invoice,['get_invoice'],1,0.2116798999486491
+want help informing of a trouble with payment,payment_issue,['payment_issue'],1,0.14615160005632788
+i want to see the status of order <order_number>,track_order,['track_order'],1,0.14157930004876107
+i do not know how to see the termination fee,check_cancellation_fee,['check_cancellation_fee'],1,0.1720229999627918
+support setting another shipping address up,set_up_shipping_address,['set_up_shipping_address'],1,0.1747177999932319
+where to see what payment methods are available?,check_payment_methods,['check_payment_methods'],1,0.15335789998061955
+can you help me to retrieve the access key of my user?,recover_password,['recover_password'],1,0.21351590007543564
+new <account_type> account,create_account,['create_account'],1,0.12695199996232986
+i do not know how to look for the bill from <person_name>,check_invoice,['check_invoice'],1,0.15991349995601922
+i want help to see aat what time i can call customer support,contact_customer_service,['contact_customer_service'],1,0.21211740002036095
+can ya help me opening a gold account for my daughter,create_account,['create_account'],1,0.16532580007333308
+there is a problem setting my new shipping address up,set_up_shipping_address,['change_shipping_address'],0,0.20067419996485114
+is it possible to obtain reimbursements of my money,get_refund,['get_refund'],1,0.15615409996826202
+i don't know how i can notify of a payment issue,payment_issue,['payment_issue'],1,0.22485670004971325
+is it possible to shop a few of your item?,place_order,['place_order'],1,0.15875399997457862
+how can i talk with an human agent,contact_human_agent,['contact_human_agent'],1,0.1348806000314653
+"i need to see my invoice <order_number> , how can i do it?",check_invoice,['check_invoice'],1,0.1843453999608755
+can you help me seeing the methods for shipping?,delivery_options,['delivery_options'],1,0.13219240005128086
+help me adding some products to order <order_number>,change_order,['change_order'],1,0.16492779995314777
+i cannot see the status of my compensation,track_refund,['track_refund'],1,0.1665227001067251
+help seeing the eta of order <order_number>,track_order,['track_order'],1,0.1468688000459224
+how can i enter another shipipng address,set_up_shipping_address,['set_up_shipping_address'],1,0.24066959996707737
+"i want to set up the delivery address, how could i do it?",set_up_shipping_address,['set_up_shipping_address'],1,0.21094430005177855
+i don't know what i have to do to sign up to your newsletter,newsletter_subscription,['newsletter_subscription'],1,0.19420479994732887
+i need assistance removing my pro account,delete_account,['delete_account'],1,0.1452172000426799
+i want to speak to customer assistance,contact_customer_service,['contact_customer_service'],1,0.16926400002557784
+can you hwlp me talking with a person?,contact_human_agent,['contact_human_agent'],1,0.14694430003874004
+what do i need to do to check the shipment options?,delivery_options,['delivery_options'],1,0.16696350008714944
+"i expect a refund of <currency_symbol> <refund_amount> , has it been processed already?",track_refund,['track_refund'],1,0.2530242999782786
+i have a issue entering my secondary delivery address,set_up_shipping_address,['set_up_shipping_address'],1,0.15431810007430613
+help me to leave an opinion about your products,review,['review'],1,0.17081560008227825
+i'm trying to unsubscribe from the newsletter,newsletter_subscription,['newsletter_subscription'],1,0.14340659999288619
+can i see at what time i can contact customer support,contact_customer_service,['contact_customer_service'],1,0.1526132000144571
+assistance to request my money back,get_refund,['get_refund'],1,0.2179366999771446
+i need to get in touch with customer support,contact_customer_service,['contact_customer_service'],1,0.17510960006620735
+assistance chatting with a live agent,contact_human_agent,['contact_human_agent'],1,0.13552070001605898
+when will i receive ordered <order_number> ?,track_order,['delivery_period'],0,0.20025899994652718
+i want help leaving my feedback for your products,review,['review'],1,0.17469109990634024
+where can i lodge a customer claim against your business?,complaint,['complaint'],1,0.1683443000074476
+i do not know what i need to do to make na order,place_order,['change_order'],0,0.158414899953641
+i'd like to locate purchase <order_number> i need assistance,track_order,['track_order'],1,0.1794870999874547
+help me cancel my subscriptiopn to ur newsletter,newsletter_subscription,['newsletter_subscription'],1,0.1778496999759227
+issue entering the shipping address,set_up_shipping_address,['change_shipping_address'],0,0.19170770002529025
+i don't know how i can change to the <account_category> account,switch_account,['switch_account'],1,0.19455789995845407
+i don't know how i can see your accepted paymentg options,check_payment_methods,['check_payment_methods'],1,0.19219120009802282
+want assistance setting my delivery address up,set_up_shipping_address,['set_up_shipping_address'],1,0.19172260002233088
+how can i get information about my gold account removal,delete_account,['delete_account'],1,0.1531152999959886
+how can i see my compensation current status,track_refund,['track_refund'],1,0.17530460003763437
+i cant open a user profile where do i report sign-u errors,registration_problems,['registration_problems'],1,0.16754819999914616
+i need support changing the delivery address,change_shipping_address,['change_shipping_address'],1,0.16716620000079274
+i want help to recover the password of my user account,recover_password,['recover_password'],1,0.15800149994902313
+i want help to notify of an issue with payments,payment_issue,['payment_issue'],1,0.19530039990786463
+ik dont know how to submit the secondary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.17096399993170053
+i am calling to see what delivery options i have,delivery_options,['delivery_options'],1,0.1792356000514701
+"you aren't helpful at all, will you direct to me an agent?",contact_human_agent,['contact_human_agent'],1,0.19752980000339448
+i want help changing my delivey address,change_shipping_address,['change_shipping_address'],1,0.1916167999152094
+could you help me to use the standard profile?,switch_account,['switch_account'],1,0.22408829990308732
+can you show me your accepted payment methods?,check_payment_methods,['check_payment_methods'],1,0.13417149998713285
+"i have to check what delivery options are there, help me",delivery_options,['delivery_options'],1,0.1722358000697568
+i want assistance to give a quick look at the invoice <order_number>,check_invoice,['check_invoice'],1,0.1882638999959454
+updating purchase <order_number>,change_order,['change_order'],1,0.21318690001498908
+i do not know what i have to do to change to the pro account,switch_account,['switch_account'],1,0.16782629990484565
+how to reset my profile pin,recover_password,['recover_password'],1,0.17405119992326945
+how to see the cancellation penalty,check_cancellation_fee,['check_cancellation_fee'],1,0.15919480007141829
+tell me about my subscription to your newsletrer,newsletter_subscription,['newsletter_subscription'],1,0.1924286000430584
+where could i send some feedback about a service?,review,['review'],1,0.14412670000456274
+reporting issue opening user profile,registration_problems,['registration_problems'],1,0.15997230005450547
+i dont know how to change my address,change_shipping_address,['change_shipping_address'],1,0.13839229999575764
+"i entered a wrong delivery address, can you correct it?",change_shipping_address,['change_shipping_address'],1,0.15180520003195852
+i have an error changing the delivery address,change_shipping_address,['change_shipping_address'],1,0.18701889994554222
+i need help buying some of your article,place_order,['place_order'],1,0.1331700999289751
+i need assistance giving a quick look at the invoice <order_number>,check_invoice,['check_invoice'],1,0.15528309997171164
+"i have to see my compensation status, help me",track_refund,['track_refund'],1,0.15434190002270043
+help me cancel ordere <order_number>,cancel_order,['cancel_order'],1,0.15919259993825108
+i do not know how i could remove the <account_category> account,delete_account,['delete_account'],1,0.14416490006260574
+i do not know how i could remove my <account_type> account,delete_account,['delete_account'],1,0.1509217000566423
+help me canceling my subscription to the newsletter,newsletter_subscription,['newsletter_subscription'],1,0.14457599993329495
+want assistance to buy some of ur artikcle,place_order,['place_order'],1,0.1488478999817744
+want help to submit feedback for ur company,review,['review'],1,0.1962054999312386
+help contacting an operator,contact_human_agent,['contact_customer_service'],0,0.16055710008367896
+how do i order some of your article?,place_order,['place_order'],1,0.1480624999385327
+updating premium account,edit_account,['switch_account'],0,0.15228709997609258
+were to cancel my subscription to the newsletter,newsletter_subscription,['newsletter_subscription'],1,0.2225036999443546
+help using the gold account,switch_account,['switch_account'],1,0.16278980008792132
+i need assistance to see when my article is gonna arrive,delivery_period,['delivery_period'],1,0.15847399993799627
+could yatell me about changing my shipping address,change_shipping_address,['change_shipping_address'],1,0.16399340005591512
+i need support modifying the shipping address,change_shipping_address,['change_shipping_address'],1,0.15801080001983792
+is it possibleto place an order from <delivery_city>,delivery_options,['delivery_options'],1,0.14019800000824034
+"i ain't registered, assistance opening an account with you",create_account,['create_account'],1,0.16841610008850694
+nede to download my bill <order_number>,get_invoice,['get_invoice'],1,0.20932889997493476
+how can i file a reclamation against ur company,complaint,['complaint'],1,0.19910780002828687
+how do i see what hours i can contact customer service?,contact_customer_service,['contact_customer_service'],1,0.22789420001208782
+what do i have to do to find my bills from <person_name>,check_invoice,['check_invoice'],1,0.15970009996090084
+lodge customer complaint against your organization,complaint,['complaint'],1,0.22316789999604225
+how to see the status of my restitution,track_refund,['track_refund'],1,0.16312389995437115
+i need help to check the early exit penalty,check_cancellation_fee,['check_cancellation_fee'],1,0.19931290007662028
+"my card was declined, inform of an error with payments",payment_issue,['payment_issue'],1,0.16217190003953874
+is there an e-mail to leave a review for a service,review,['review'],1,0.15834179997909814
+i need assistance seeing the eta of order <order_number>,track_order,['track_order'],1,0.1629227000521496
+find information about signing up to your newsletter,newsletter_subscription,['newsletter_subscription'],1,0.16208109993021935
+i have a question about a freemium account cancellation,delete_account,['delete_account'],1,0.2011206999886781
+how to shop some articles,place_order,['place_order'],1,0.1601953998906538
+i do not know how i can report a sign-up error,registration_problems,['registration_problems'],1,0.1947673000395298
+i need assistance to check when will my product arrive,delivery_period,['delivery_period'],1,0.1778179999673739
+i want assistance acquiring a few of ur item,place_order,['place_order'],1,0.17967440001666546
+help me call customer assistance,contact_customer_service,['contact_customer_service'],1,0.2135119999293238
+i need help to check the cancellation charge,check_cancellation_fee,['check_cancellation_fee'],1,0.17416910000611097
+i dont know how i can take a quick look at the bill <order_number>,check_invoice,['check_invoice'],1,0.19554779992904514
+how do i use the <account_category> profile?,switch_account,['switch_account'],1,0.2061617000726983
+i have tl see how soon can i expect my shipment,delivery_period,['delivery_period'],1,0.15801389992702752
+i have got to download my invoice <order_number> how do i do it,get_invoice,['get_invoice'],1,0.17790489993058145
+i have problems submitting a secondary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.21059609996154904
+"i cannot find my invoice <order_number> , will you mail it to me?",get_invoice,['get_invoice'],1,0.20890180009882897
+assistance giving a quick look at my bill from <person_name>,check_invoice,['check_invoice'],1,0.2638557000318542
+could you help me check the termination penalty?,check_cancellation_fee,['check_cancellation_fee'],1,0.20810639997944236
+i need assistance retsoring the fucking key of my user,recover_password,['recover_password'],1,0.25645999994594604
+i do not know what to do to check the early exit fee,check_cancellation_fee,['check_cancellation_fee'],1,0.16809109994210303
+i dont know how to switch to the standard account,switch_account,['switch_account'],1,0.19378410000354052
+i have got to talk to customer assistance how to do it,contact_customer_service,['contact_customer_service'],1,0.14662739995401353
+what do i need to do to see bill <order_number> ?,check_invoice,['check_invoice'],1,0.13316690002102405
+i don't know how to change to the pro account,switch_account,['switch_account'],1,0.1284272000193596
+"i haven't registered, can i open a standard account?",create_account,['create_account'],1,0.14136160002090037
+can i inform of sign-up problems,registration_problems,['registration_problems'],1,0.1898640999570489
+i don't know how i could check my bill <order_number>,check_invoice,['check_invoice'],1,0.1352008000249043
+help me to receive the bloody newsletter,newsletter_subscription,['newsletter_subscription'],1,0.08551500004250556
+i do not have a <account_type> account ned help creating one,create_account,['create_account'],1,0.11131339997518808
+how to see at what time customer service available is?,contact_customer_service,['contact_customer_service'],1,0.0999316000379622
+i have to inform of errors with online payments,payment_issue,['payment_issue'],1,0.08696109999436885
+want assistance ordering a few of your article,place_order,['place_order'],1,0.09002220002003014
+i have to see how long it takes for my product to arrive,delivery_period,['delivery_period'],1,0.08792429999448359
+using freemium accouny,switch_account,['switch_account'],1,0.08470369991846383
+can i contact a human agent?,contact_human_agent,['contact_human_agent'],1,0.11701379995793104
+"i have to see the methods for shipment, i need assistance",delivery_options,['delivery_options'],1,0.09887930005788803
+i do not know how to look for my invoice from <person_name>,check_invoice,['check_invoice'],1,0.09578790003433824
+i have to notify of issues with a signup,registration_problems,['registration_problems'],1,0.10358200001064688
+"i lost the bills from <person_name> , mail them to me",get_invoice,['get_invoice'],1,0.13594890001695603
+delete a product from order <order_number>,change_order,['cancel_order'],0,0.1785146000329405
+i am trying to update purchase <order_number>,change_order,['change_order'],1,0.14026210003066808
+opening new <account_type> account,create_account,['create_account'],1,0.24201159994117916
+assistance to inform of a damn payment issue,payment_issue,['payment_issue'],1,0.1490579000674188
+can you help me to open a freemium account?,create_account,['create_account'],1,0.17551049997564405
+i need assistance seeing when will my parcel arrive,delivery_period,['delivery_period'],1,0.19874309992883354
+i am calling to see when will my product arirve,delivery_period,['delivery_period'],1,0.18648060003761202
+"i have to set my delivery address up, i need assistance",set_up_shipping_address,['set_up_shipping_address'],1,0.1909573000157252
+how do i see purchase <order_number> status,track_order,['track_order'],1,0.19806129997596145
+need to use the premium account,switch_account,['switch_account'],1,0.17514579999260604
+"i want to downlpad my invoice from <person_name> , i need help",get_invoice,['get_invoice'],1,0.1923349000280723
+issue creating user,registration_problems,['create_account'],0,0.186540300026536
+assistance contacting customer service,contact_customer_service,['contact_customer_service'],1,0.17600110010243952
+"i have got to reset my profile access key, can you help me?",recover_password,['recover_password'],1,0.16471499996259809
+i have issues entering a secondary delivery address,set_up_shipping_address,['set_up_shipping_address'],1,0.22811439994256943
+can you help me see what methods for delivery i have?,delivery_options,['delivery_options'],1,0.1878046999918297
+help me getting the bill from <person_name>,get_invoice,['check_invoice'],0,0.15680930006783456
+i want help to create a standard account for my fiance,create_account,['create_account'],1,0.2151124000083655
+need help deleting something from purchase <order_number>,change_order,['cancel_order'],0,0.22988989995792508
+could you help me enter the new shipping address?,set_up_shipping_address,['set_up_shipping_address'],1,0.23461949999909848
+i need assistance downloading my bill <order_number>,get_invoice,['get_invoice'],1,0.2036051000468433
+wanna use th gold account how can i do it,switch_account,['switch_account'],1,0.16851109999697655
+how to change the details included on my profile?,edit_account,['edit_account'],1,0.13958920002914965
+i try to acquire some items,place_order,['place_order'],1,0.16909109998960048
+help setting up the secondary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.17491179995704442
+i need to earn several articles,place_order,['place_order'],1,0.20109069999307394
+i do not know how to find invoice <order_number>,check_invoice,['check_invoice'],1,0.19135990005452186
+i dont know what to do to download invoice <order_number>,get_invoice,['get_invoice'],1,0.20072279998566955
+assistance cancelling the subscription to ur newsletter,newsletter_subscription,['newsletter_subscription'],1,0.215194100048393
+want help to contact customer service,contact_customer_service,['contact_customer_service'],1,0.20535679999738932
+where do i report problems with online payment,payment_issue,['payment_issue'],1,0.2763758000219241
+canceling order <order_number>,cancel_order,['cancel_order'],1,0.24232049996498972
+assistance to receive a compensation,get_refund,['get_refund'],1,0.17169990006368607
+correctinmg details on <account_type> account,edit_account,['edit_account'],1,0.1790908999973908
+i have a problem trying to correct the shipping address,change_shipping_address,['change_shipping_address'],1,0.2053338000550866
+i want help to check the termination penalties,check_cancellation_fee,['check_cancellation_fee'],1,0.2290326999500394
+can i inform of an issue with a registration,registration_problems,['registration_problems'],1,0.1585274999961257
+could you help me use the gold profile?,switch_account,['switch_account'],1,0.18770580005366355
+what do i need to do to change to the pro account?,switch_account,['switch_account'],1,0.20429579995106906
+"i have to order some of your article, how can i do it?",place_order,['place_order'],1,0.2295234000775963
+i have got to submit my new shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.237336500082165
+what do i need to do to check the goddamn shipping options?,delivery_options,['delivery_options'],1,0.16380859992932528
+i try to track purchase <order_number>,track_order,['track_order'],1,0.1731168000260368
+editing informaqtion on platinum account,edit_account,['edit_account'],1,0.1863823999883607
+i can't receive the company newsletter,newsletter_subscription,['newsletter_subscription'],1,0.24824380001518875
+help retrieving the password of my account,recover_password,['recover_password'],1,0.22242939996067435
+issues setting my new delivery address up,set_up_shipping_address,['change_shipping_address'],0,0.22934849990997463
+can uhelp me filing a consumer claim against ur organization,complaint,['complaint'],1,0.1810691999271512
+i do not know what i have to do to chat with an assistant,contact_human_agent,['contact_human_agent'],1,0.23518859990872443
+can ya give me information about a forgotten access key,recover_password,['recover_password'],1,0.15372419997584075
+help me to notify of errors with payments,payment_issue,['payment_issue'],1,0.2271684999577701
+i try to see whay hours i can reach customer support,contact_customer_service,['contact_customer_service'],1,0.15063719998579472
+is there an address to send a review?,review,['review'],1,0.14420159999281168
+i dont know what i have to do to talk with customer service,contact_customer_service,['contact_customer_service'],1,0.24461579998023808
+where can i enter a secondary shipping adcress,set_up_shipping_address,['set_up_shipping_address'],1,0.14246110001113266
+can you give me information about opening <account_type> accounts?,create_account,['create_account'],1,0.14331830001901835
+help using the premium profile,switch_account,['switch_account'],1,0.1664906000951305
+i need help leaving my feedback for your products,review,['review'],1,0.1727058000396937
+i do not know what i have to do to cal customer service,contact_customer_service,['contact_customer_service'],1,0.21078969992231578
+help seeing your money back policy,check_refund_policy,['check_refund_policy'],1,0.15942959999665618
+assistance to leave some feedback,review,['review'],1,0.15961470000911504
+another pro account,create_account,['create_account'],1,0.14133299991954118
+i dont know how i can talk to an operator,contact_human_agent,['contact_human_agent'],1,0.20431229996029288
+i want assistance to speak to an agentt,contact_human_agent,['contact_human_agent'],1,0.17602250003255904
+making customer reclamation against ur company,complaint,['complaint'],1,0.17356659995857626
+"i ain't registered, how to open a standard account with you?",create_account,['create_account'],1,0.2693010000512004
+where do i see the accepted payment options,check_payment_methods,['check_payment_methods'],1,0.17814050009474158
+i have got to make an order,place_order,['place_order'],1,0.16034569998737425
+i want help notifying of issues with a sign-up,registration_problems,['registration_problems'],1,0.2267549999523908
+i don't know what to do to download the bill <order_number>,get_invoice,['get_invoice'],1,0.15312839997932315
+can you help me to see if there are any news on my refund?,track_refund,['track_refund'],1,0.20942089997697622
+i awnt help restoring my pass,recover_password,['recover_password'],1,0.20218150003347546
+i dont wat order <order_number> cancel it,cancel_order,['cancel_order'],1,0.1985797000816092
+i lost bill <order_number> could ya mail it to me,get_invoice,['get_invoice'],1,0.17017079994548112
+update data on pro account,edit_account,['edit_account'],1,0.19098279997706413
+i do not know how to inform of an error with payments,payment_issue,['payment_issue'],1,0.17680189991369843
+help solving a payment problem,payment_issue,['payment_issue'],1,0.14562790002673864
+i want help to get in touch with goddamn customer assistance,contact_customer_service,['contact_customer_service'],1,0.1359025000128895
+what is the ucstomer support working hours,contact_customer_service,['contact_customer_service'],1,0.1800881999079138
+show me at what time i can reach customre service,contact_customer_service,['contact_customer_service'],1,0.20711259997915477
+edit platinum accont,edit_account,['edit_account'],1,0.18280640000011772
+is it possible to check the cancellation penalty?,check_cancellation_fee,['check_cancellation_fee'],1,0.26833800005260855
+i want assistance to send feedback for your services,review,['review'],1,0.15703539992682636
+i would like to add something to purchase <order_number>,change_order,['change_order'],1,0.24420409998856485
+assistance shopping an item,place_order,['place_order'],1,0.15186710003763437
+can i modify purchase <order_number> ?,change_order,['change_order'],1,0.2085104000288993
+open another premium account,create_account,['create_account'],1,0.19610619999002665
+want asistance to download the bill <order_number>,get_invoice,['get_invoice'],1,0.12555419991258532
+help looking for the bill <order_number>,check_invoice,['check_invoice'],1,0.1351753999479115
+i need assistance to download bill <order_number>,get_invoice,['get_invoice'],1,0.1658736999379471
+i don't know what i need to do to remove my standard account,delete_account,['delete_account'],1,0.1718050999334082
+i want assistance seeing thw termination penalties,check_cancellation_fee,['check_cancellation_fee'],1,0.1708606000756845
+need help to notify of problems with payment,payment_issue,['payment_issue'],1,0.22841889993287623
+assistance to report issues with payment,payment_issue,['payment_issue'],1,0.21720710000954568
+i need assistance canceling purchase <order_number>,cancel_order,['cancel_order'],1,0.1958046000218019
+i need information about my standard account deletion,delete_account,['delete_account'],1,0.1845116000622511
+i want assistance to check how soon can iexpect my purchase,delivery_period,['delivery_period'],1,0.20015729998704046
+want asistance canceling order <order_number>,cancel_order,['cancel_order'],1,0.1373248000163585
+can uhelp me changing to the standard account,switch_account,['switch_account'],1,0.19149999995715916
+assistance seeing how long reimbursements usually take,check_refund_policy,['check_refund_policy'],1,0.22176129999570549
+"i want to talk to customer assistance, i need help",contact_customer_service,['contact_customer_service'],1,0.20027809997554868
+i do not know how i could contact fucking customer support,contact_customer_service,['contact_customer_service'],1,0.1867621000856161
+i don't know what i have to do to look for invoice <order_number>,check_invoice,['check_invoice'],1,0.18980030005332083
+i am trying to receive a restitution of money,get_refund,['get_refund'],1,0.2186503999400884
+where do i purchase some products?,place_order,['place_order'],1,0.2017878000624478
+i try to unsubscribe from your newsletter,newsletter_subscription,['newsletter_subscription'],1,0.15090010000858456
+what do i need to do to inform of problems wiht payment,payment_issue,['payment_issue'],1,0.2046613999409601
+change to <account_type> account,switch_account,['switch_account'],1,0.18169940006919205
+where can i submit fedback for ur products,review,['review'],1,0.12781590002123266
+switching to standard account,switch_account,['switch_account'],1,0.16428029991220683
+could ya help me set a new shipping address up,set_up_shipping_address,['set_up_shipping_address'],1,0.1883354999590665
+i don't know what to do to download my bill <order_number>,get_invoice,['get_invoice'],1,0.13377349998336285
+how long does it take for a damn article to arrive?,delivery_period,['delivery_period'],1,0.1438540000235662
+need to modify my delivery addrexs how do i do it,change_shipping_address,['change_shipping_address'],1,0.19305240001995116
+do uhave a toll-free customer assistance phone number,contact_customer_service,['contact_customer_service'],1,0.17735190002713352
+i need assistance talking with a fucking operator,contact_human_agent,['contact_human_agent'],1,0.16214749997016042
+how to set up my secondary shipping address?,set_up_shipping_address,['set_up_shipping_address'],1,0.18970910005737096
+where can i see when will my article arrive?,delivery_period,['delivery_period'],1,0.21866840007714927
+i need assistance to swap a product of purchase <order_number>,change_order,['change_order'],1,0.19545959995593876
+i want assistance setting the secondary delivery address up,set_up_shipping_address,['set_up_shipping_address'],1,0.17719099996611476
+canceling order,cancel_order,['cancel_order'],1,0.16144850000273436
+i don't know how i can notify of issues with a registration,registration_problems,['registration_problems'],1,0.17084729997441173
+"i need to acquire some of your item, help me",place_order,['place_order'],1,0.19982229999732226
+wanna see at what time customer service available is,contact_customer_service,['contact_customer_service'],1,0.19943160004913807
+"the experience with you has been bad, i try to file a claim",complaint,['complaint'],1,0.17908909998368472
+i have to open a premium account,create_account,['create_account'],1,0.1925377999432385
+how can i talk to customer assitance,contact_customer_service,['contact_customer_service'],1,0.22169419995043427
+is it possible to remove the <account_type> account,delete_account,['delete_account'],1,0.20604520000051707
+i need help buying several of ur item,place_order,['place_order'],1,0.211322300019674
+want help to file a consumer claim against your organization,complaint,['complaint'],1,0.1820202999515459
+where can i get information about my lost pin code?,recover_password,['recover_password'],1,0.16353280004113913
+wanna earn some of ur article,place_order,['place_order'],1,0.152145899948664
+i need assistance to change to the gold account,switch_account,['switch_account'],1,0.19807899999432266
+i do not know how i can file a claim against ur business,complaint,['complaint'],1,0.22325590008404106
+i cant see the compensation status,track_refund,['track_refund'],1,0.20500860002357513
+help me entering the secondary delivery address,set_up_shipping_address,['set_up_shipping_address'],1,0.2179641000693664
+i don't know what i have to do to acquire several products,place_order,['place_order'],1,0.17111509991809726
+i want to set up my secondary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.19073369994293898
+i want to cancel the compqny newsletter subscription,newsletter_subscription,['newsletter_subscription'],1,0.15508000005502254
+"i cannot understand a word you say, can i contact someone?",contact_human_agent,['contact_human_agent'],1,0.15065580001100898
+i dont know what to do to recover myuser account pin,recover_password,['recover_password'],1,0.15649990004021674
+making purchase,place_order,['place_order'],1,0.20746639999561012
+need to correct the damn data on my user how do i do it,edit_account,['edit_account'],1,0.15712300001177937
+want help correcting my address,change_shipping_address,['change_shipping_address'],1,0.21776909998152405
+where to cancel the subscription to ur company newsletter,newsletter_subscription,['newsletter_subscription'],1,0.21586210001260042
+i do not know how to see when my delivery is gonna arrive,delivery_period,['delivery_period'],1,0.15185040002688766
+i dont know what i need to do to download invoice <order_number>,get_invoice,['get_invoice'],1,0.17030529992189258
+i have to see how long it takes for my shipment to arrive,delivery_period,['delivery_period'],1,0.22745130001567304
+help me order solme of ur article,place_order,['change_order'],0,0.1914589999942109
+i don't know what to do to inform of an error with a sign-up,registration_problems,['registration_problems'],1,0.18925419996958226
+"i have to speak to customer support, how can i do it?",contact_customer_service,['contact_customer_service'],1,0.24194930004887283
+can i cancel my subscription to the corporate newsletter?,newsletter_subscription,['newsletter_subscription'],1,0.15234829997643828
+i want help leaving a comment about a service,review,['review'],1,0.1711911999154836
+"i have got to receive your newsletter, can you help me?",newsletter_subscription,['newsletter_subscription'],1,0.19025099999271333
+i have got to locate my bill <order_number> how can i do it,check_invoice,['check_invoice'],1,0.1428943999344483
+can i check what hours i can reach customer assistance?,contact_customer_service,['contact_customer_service'],1,0.15127389994449914
+help me removing a product from order <order_number>,change_order,['cancel_order'],0,0.13318950007669628
+i want to check the early termination penalty,check_cancellation_fee,['check_cancellation_fee'],1,0.17947900004219264
+how can i find information about the shipping period?,delivery_period,['delivery_period'],1,0.08522130001801997
+can ya help me change my address,change_shipping_address,['change_shipping_address'],1,0.09140620008111
+can you help me talking with an agent?,contact_human_agent,['contact_human_agent'],1,0.09077020001132041
+i do not know what i need to do to speak to a person,contact_human_agent,['contact_human_agent'],1,0.1003637999529019
+acn i make a consumer reclamation against your business?,complaint,['complaint'],1,0.0900599000742659
+i try to see what hours i can call customer support,contact_customer_service,['contact_customer_service'],1,0.15675870003178716
+assistance checking what hours i can reach customer sdupport,contact_customer_service,['contact_customer_service'],1,0.17440609994810075
+"i have to talk to an assistant, help me",contact_human_agent,['contact_human_agent'],1,0.1492420999566093
+i don't know what to do to change to the pro account,switch_account,['switch_account'],1,0.17262749990914017
+how to restore the key of my profile,recover_password,['recover_password'],1,0.1842205999419093
+tell me about a shipping address correction,change_shipping_address,['change_shipping_address'],1,0.19466399995144457
+i do not know how to cancel purchasw <order_number>,cancel_order,['cancel_order'],1,0.1352963000535965
+wana talk to a goddamn person,contact_human_agent,['contact_human_agent'],1,0.15357600001152605
+where do i restore my user account pass?,recover_password,['recover_password'],1,0.15951140003744513
+where could i find my invoice <order_number>,check_invoice,['get_invoice'],0,0.19118449999950826
+what do i need to do to demand my money back?,get_refund,['get_refund'],1,0.17699459998402745
+i don't know what to do to download my invoice <order_number>,get_invoice,['get_invoice'],1,0.15379210002720356
+"the experience with you was awful, help me file a complaint",complaint,['complaint'],1,0.19754799990914762
+i want help to locate order <order_number>,track_order,['change_order'],0,0.19668699998874217
+can i get in touch with customer support,contact_customer_service,['contact_customer_service'],1,0.16636470006778836
+"someone stole my goddamn account pin, want help resyoring it",recover_password,['recover_password'],1,0.15380890003871173
+can i place an ordewr from <delivery_country> ?,delivery_options,['delivery_options'],1,0.2301897999132052
+can ya help me to inform of an issue with a signup,registration_problems,['registration_problems'],1,0.1759016999276355
+i cant open a profile where do i inform of a sign-up issue,registration_problems,['registration_problems'],1,0.19780520000495017
+i don't know how to cancel the <account_type> account,delete_account,['delete_account'],1,0.15721420000772923
+"i need to send some feedback for a service, how to do it?",review,['review'],1,0.18188439996447414
+updating user profile,edit_account,['edit_account'],1,0.20702289999462664
+have a problem with a key reset,recover_password,['recover_password'],1,0.16817550000268966
+there are troubles editing my address,change_shipping_address,['change_shipping_address'],1,0.18419499997980893
+help to report registration errors,registration_problems,['registration_problems'],1,0.1989694000221789
+there is a problem setting up my delivery address,set_up_shipping_address,['change_shipping_address'],0,0.15662270004395396
+how can i notify of an error with a registration?,registration_problems,['registration_problems'],1,0.16760059993248433
+what do i need to do to see the bill from <person_name>,check_invoice,['check_invoice'],1,0.1691364999860525
+i have got to check the invoces from <person_name>,check_invoice,['check_invoice'],1,0.17746370006352663
+i need to file a customer claim against your organizaion,complaint,['complaint'],1,0.1779003000119701
+where to enter another delivery address?,set_up_shipping_address,['set_up_shipping_address'],1,0.20284929999615997
+i do not know how to write a comment about your services,review,['review'],1,0.16386480000801384
+is it possible to order from <delivery_city>,delivery_options,['delivery_options'],1,0.18030010000802577
+i want information about the removal of my <account_type> account,delete_account,['delete_account'],1,0.1573143000714481
+i want assistance checking how soon can i expect the item,delivery_period,['delivery_period'],1,0.20238059991970658
+i need help leaving an opinion for a product,review,['review'],1,0.14504879992455244
+i don't know what to do to chat with an assistant,contact_human_agent,['contact_human_agent'],1,0.15626449999399483
+help me to switch an item of order <order_number>,change_order,['change_order'],1,0.1590421999571845
+how soon can i expect my order?,delivery_period,['delivery_period'],1,0.1558861000230536
+do you have a toll-free number to reach customer support?,contact_customer_service,['contact_customer_service'],1,0.20203699998091906
+help me checking what options for delivery i have,delivery_options,['delivery_options'],1,0.27427980001084507
+i have to see the status of purchase <order_number> how do i do it,track_order,['track_order'],1,0.16039489989634603
+can uhelp me cancelling order <order_number>,cancel_order,['cancel_order'],1,0.1889109000330791
+can uhelp me requesting reimbursements of my money,get_refund,['get_refund'],1,0.16266939998604357
+do you have an e-mail to contact customer assistance?,contact_customer_service,['contact_customer_service'],1,0.18746379995718598
+how do i make a reclamation against your organization?,complaint,['complaint'],1,0.24372249993029982
+i call to check when will my product arrive,delivery_period,['delivery_period'],1,0.17758569994475693
+how can i check the payment modalities?,check_payment_methods,['check_payment_methods'],1,0.13240289990790188
+would it be possible to locate the invoice from <person_name>,check_invoice,['get_invoice'],0,0.17814920004457235
+help cancelling my company newsletter subscription,newsletter_subscription,['newsletter_subscription'],1,0.15476469998247921
+help me set up the delivery address,set_up_shipping_address,['set_up_shipping_address'],1,0.1473831000039354
+i have to see how long it takes for my delivery to arrive,delivery_period,['delivery_period'],1,0.1721423000562936
+cancel my corporate newsletter subscription,newsletter_subscription,['newsletter_subscription'],1,0.23978669999632984
+i cannot cancel my subscription ti your newsletter,newsletter_subscription,['newsletter_subscription'],1,0.13787239999510348
+i have to notify of errors with online payment,payment_issue,['payment_issue'],1,0.1460988000035286
+how could i report problems with payment?,payment_issue,['payment_issue'],1,0.18606249999720603
+i cannot edit the shipping address,change_shipping_address,['change_shipping_address'],1,0.1536962001118809
+i have got to check the invoices from <person_name>,check_invoice,['check_invoice'],1,0.14033339999150485
+"i haave to check the termination charge, i need help",check_cancellation_fee,['check_cancellation_fee'],1,0.17718140000943094
+there are issues entering my new shipping address,set_up_shipping_address,['change_shipping_address'],0,0.19103340001311153
+help to use the standard account,switch_account,['switch_account'],1,0.1636663000099361
+where can i notify of a registration issue?,registration_problems,['registration_problems'],1,0.1470832999330014
+neerd help buying some bloody products,place_order,['place_order'],1,0.14930879999883473
+what do i need to do to update the delivery address?,change_shipping_address,['change_shipping_address'],1,0.17026390007231385
+i'd like to check what hours customer support available is,contact_customer_service,['contact_customer_service'],1,0.2292620000662282
+i do not know how i can cancel my <account_category> account,delete_account,['delete_account'],1,0.11915689997840673
+how can i speak with an assistznt,contact_human_agent,['contact_human_agent'],1,0.18450179998762906
+editing account,edit_account,['edit_account'],1,0.1788799000205472
+how long until i receiver my reimbursement of money,get_refund,['check_refund_policy'],0,0.18099799996707588
+"i have to submit my damn secondary delivery address, help me",set_up_shipping_address,['set_up_shipping_address'],1,0.14063509996049106
+removing pro account,delete_account,['delete_account'],1,0.14496599999256432
+i want help to check what shipping methods are there,delivery_options,['delivery_options'],1,0.12104639993049204
+can ya help me to set my shippiong address up,set_up_shipping_address,['set_up_shipping_address'],1,0.1847376999212429
+want hel seeing how long the shipping takes,delivery_period,['delivery_period'],1,0.169441599980928
+help trying to edit my delivery address,change_shipping_address,['change_shipping_address'],1,0.14155609998852015
+need to write a comment about ur company could huelp me,review,['review'],1,0.16483200003858656
+how can i switch to the freemium account?,switch_account,['switch_account'],1,0.17559660004917532
+talk with customer service,contact_customer_service,['contact_customer_service'],1,0.17059569992125034
+update information on gold account,edit_account,['edit_account'],1,0.13382149999961257
+assistance to contact an operator,contact_human_agent,['contact_customer_service'],0,0.17133320006541908
+i do not know how i can send my feedback about your products,review,['review'],1,0.16864100005477667
+i need to check how long it takes for my shipment to arrive,delivery_period,['delivery_period'],1,0.18403440003748983
+can you help me to submit a different delivery address?,set_up_shipping_address,['set_up_shipping_address'],1,0.24177699990104884
+i don't know what to do to call customer support,contact_customer_service,['contact_customer_service'],1,0.18510270002298057
+assistance to dowmload the invoice from <person_name>,get_invoice,['get_invoice'],1,0.14602250000461936
+i try to switch to the <account_category> account,switch_account,['switch_account'],1,0.17429649992845953
+i have to inform of damn problems with payment,payment_issue,['payment_issue'],1,0.14851039997301996
+i need assistancenotifying of a goddamn issue with payment,payment_issue,['payment_issue'],1,0.16930469998624176
+where can i inform of problems with payment?,payment_issue,['payment_issue'],1,0.18688619998283684
+help me to see when will my item arrive,delivery_period,['delivery_period'],1,0.20652270002756268
+how can i see my bill from <person_name> ?,check_invoice,['check_invoice'],1,0.14740230003371835
+i want help to write a opinion for ur products,review,['review'],1,0.10488790005911142
+where could i inform of issues with a signup?,registration_problems,['registration_problems'],1,0.12871399999130517
+"i cannot open a profile, i have to report a signup error",registration_problems,['registration_problems'],1,0.18569039995782077
+i call to lodge a consumer reclamation against your business,complaint,['complaint'],1,0.2126929999794811
+want help receiving compensations,get_refund,['get_refund'],1,0.15407179994508624
+"i want to see when will my product arrive, how can i do it?",delivery_period,['delivery_period'],1,0.18240059993695468
+is it possible to see when my product is going to arrive?,delivery_period,['delivery_period'],1,0.22967859997879714
+i need to see how soon can i expect my purchase,delivery_period,['delivery_period'],1,0.12195150007028133
+checking order <order_number> status,track_order,['track_order'],1,0.19452999997884035
+how can i find information about a delivery address change?,change_shipping_address,['change_shipping_address'],1,0.13131690002046525
+need assistance to make a customer claim against ur business,complaint,['complaint'],1,0.12905079999472946
+can uhelp me lodgin a reclamation against ur business,complaint,['complaint'],1,0.16601379995699972
+how to check the options for delivery?,delivery_options,['delivery_options'],1,0.14122780004981905
+i want to report a problem with payment,payment_issue,['payment_issue'],1,0.1737453000387177
+"i cannot afford this article, cancel order <order_number>",cancel_order,['cancel_order'],1,0.14639309991616756
+help to purchase something,place_order,['place_order'],1,0.1260735000250861
+"i have lost my invoices from <person_name> , show it tome",check_invoice,['get_invoice'],0,0.14817449997644871
+can i check the early termination fee?,check_cancellation_fee,['check_cancellation_fee'],1,0.15535870008170605
+i do not know how to leave my feedback for a product,review,['review'],1,0.13841029989998788
+i do not know what i need to do to find the invoice <order_number>,check_invoice,['check_invoice'],1,0.14275600004475564
+"i have got to edit purchase <order_number> , could you help me?",change_order,['change_order'],1,0.16119069990236312
+help me creating a <account_type> account,create_account,['create_account'],1,0.1173306000418961
+how can i check if there are any news on my refund,track_refund,['track_refund'],1,0.12866239994764328
+"i cannot pay, where cani report problems with payment?",payment_issue,['payment_issue'],1,0.1735965000698343
+help me usew the freemium account,switch_account,['switch_account'],1,0.14881360006984323
+i have got to speak with an operator,contact_human_agent,['contact_human_agent'],1,0.13487119995988905
+i need help to correct the delivery address,change_shipping_address,['change_shipping_address'],1,0.13827970006968826
+howcan i receive a reimbursement,get_refund,['check_refund_policy'],0,0.1725517000304535
+change to the platinum account,switch_account,['switch_account'],1,0.1586897000670433
+i need assistance reporting payment problems,payment_issue,['payment_issue'],1,0.1191964999306947
+can you help me retrieve the pin code of my account?,recover_password,['recover_password'],1,0.1392665000166744
+what do i have to do to change my delivery address?,change_shipping_address,['change_shipping_address'],1,0.1441054999595508
+i want help to check the early termination penalties,check_cancellation_fee,['check_cancellation_fee'],1,0.1586949999909848
+i do not know how i can report a registration problem,registration_problems,['registration_problems'],1,0.14849300007335842
+creating <account_category> account,create_account,['create_account'],1,0.13087210000958294
+i need assistance resetting the key of my user account,recover_password,['recover_password'],1,0.13075389992445707
+help me to report errors with payment,payment_issue,['payment_issue'],1,0.21839519997593015
+can you help me report a problem with online payment?,payment_issue,['payment_issue'],1,0.16980549995787442
+"i need to acquire some products, can i get some help?",place_order,['place_order'],1,0.10333499999251217
+can i enter a secondary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.146095999982208
+i do not know how i can see the early exit charges,check_cancellation_fee,['check_cancellation_fee'],1,0.1313968999311328
+i need to see the early exit penalties,check_cancellation_fee,['check_cancellation_fee'],1,0.14923350000754
+reset the access key of my account,recover_password,['recover_password'],1,0.1605750999879092
+can i add a damn item to purchase <order_number> ?,change_order,['change_order'],1,0.171776800067164
+i want to check at what time i can reach customer serfvice,contact_customer_service,['contact_customer_service'],1,0.18196069996338338
+is there an e-mail to submit a comment for your services?,review,['review'],1,0.15178050007671118
+lodging consumer complaint against your business,complaint,['complaint'],1,0.1678940000711009
+help me to chat with an agent,contact_human_agent,['contact_human_agent'],1,0.16271880001295358
+is it possible to write an opinion about a service?,review,['review'],1,0.1213440999854356
+i need assistance with a shipping address update,change_shipping_address,['set_up_shipping_address'],0,0.13534339994657785
+i want help checking what methods for delivery are there,delivery_options,['delivery_options'],1,0.1590474999975413
+i don't know how to receive your company newsletter,newsletter_subscription,['newsletter_subscription'],1,0.19424199999775738
+need to lodge a fucking customer complaint,complaint,['complaint'],1,0.11370230000466108
+i want support modifying the shipping address,change_shipping_address,['change_shipping_address'],1,0.15043659997172654
+modifying gold account,edit_account,['switch_account'],0,0.15433150005992502
+can you help me canceling the goddamn platinum account?,delete_account,['delete_account'],1,0.15073800005484372
+i want help to submit a different shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.2944647000404075
+i want assistance to reset my pwd,recover_password,['recover_password'],1,0.15775230003055185
+how can i get information about pro account cancellations,delete_account,['delete_account'],1,0.1289250000845641
+help with a delivery address correction,change_shipping_address,['change_shipping_address'],1,0.17083439999260008
+help speaking with customer support,contact_customer_service,['contact_customer_service'],1,0.18684430001303554
+i cant find anything about the cancellation fees,check_cancellation_fee,['check_cancellation_fee'],1,0.14523150003515184
+can ya help me purchase some of ur item,place_order,['place_order'],1,0.10657449997961521
+is it possible to notify of signup problems?,registration_problems,['registration_problems'],1,0.12921090004965663
+i try to make a claim against ur organization,complaint,['complaint'],1,0.13408799993339926
+i try to retrieve the pin code of my account,recover_password,['recover_password'],1,0.13191560003906488
+i have got to see how long the delivery takes,delivery_period,['delivery_period'],1,0.1417830999707803
+i do not know what i have to do to delete a standard account,delete_account,['delete_account'],1,0.11966860003303736
+informing of issue with sign-up,registration_problems,['registration_problems'],1,0.13093490002211183
+help me see the options for shipping,delivery_options,['delivery_options'],1,0.12833019997924566
+i cannot restore the key of my profile,recover_password,['recover_password'],1,0.12801320001017302
+i cant make a transfer report troubles with online payment,payment_issue,['payment_issue'],1,0.1476495999377221
+i have to contact a human agent,contact_human_agent,['contact_human_agent'],1,0.16216909990180284
+i do not know how i can notify of registration problems,registration_problems,['registration_problems'],1,0.1533136999933049
+i want to know more about opening a standard account,create_account,['create_account'],1,0.1220730000641197
+i dont know what i need to do to locate invoice <order_number>,check_invoice,['check_invoice'],1,0.12981770001351833
+i need help to submit my feedback for a service,review,['review'],1,0.12582910002674907
+i need to take a quick look at the bills from <person_name>,check_invoice,['check_invoice'],1,0.1279288000660017
+open gold account,create_account,['create_account'],1,0.20278579997830093
+i want help acquiring a few of ur item,place_order,['place_order'],1,0.19300579989794642
+i have to cancel order <order_number>,cancel_order,['cancel_order'],1,0.17178219999186695
+can i check what hours i can call customer assitsance,contact_customer_service,['contact_customer_service'],1,0.1365553999785334
+i need help to request reimbursements of money,get_refund,['get_refund'],1,0.12348730000667274
+i am tring to see the early exit penalty,check_cancellation_fee,['check_cancellation_fee'],1,0.1486775999655947
+how can i demand a compensation?,get_refund,['get_refund'],1,0.15700409992132336
+shiping to <delivery_city>,delivery_options,['delivery_options'],1,0.1995508000254631
+order <phone_number> current status,track_order,['track_order'],1,0.1734959000023082
+how do i change an article of purchase <order_number> ?,change_order,['change_order'],1,0.1531474000075832
+i try to make a consumer complaint against your company,complaint,['complaint'],1,0.14979089994449168
+i do not know what to do to download the bill <order_number>,get_invoice,['get_invoice'],1,0.15521280001848936
+where to shop some of ur item,place_order,['place_order'],1,0.17708769999444485
+what do i have to do to inform of payment errors?,payment_issue,['payment_issue'],1,0.20189750008285046
+"i have got to see what shipping methods are there, help me",delivery_options,['delivery_options'],1,0.1769190999912098
+i do not know how i could download the invoice <order_number>,get_invoice,['get_invoice'],1,0.15357110009063035
+i do not know how i can leave my feedback for your services,review,['review'],1,0.1269849999807775
+i want to inform of an issue with online payments,payment_issue,['payment_issue'],1,0.18749160005245358
+how do i list the allowed payment options?,check_payment_methods,['check_payment_methods'],1,0.1477974000154063
+there are errors setting up a different shipping address,set_up_shipping_address,['change_shipping_address'],0,0.17008529999293387
+i am trying to obtain a reimbursement,get_refund,['check_refund_policy'],0,0.19261750008445233
+assistance seeing the termination penalty,check_cancellation_fee,['check_cancellation_fee'],1,0.1791842000093311
+"i need to give a quick look at my invoice <order_number> , help me",check_invoice,['check_invoice'],1,0.16183190001174808
+assistance to restore the pin of my account,recover_password,['recover_password'],1,0.13205540005583316
+i need to see if there is anything new on the compensation,track_refund,['track_refund'],1,0.16673359996639192
+check options for delivery,delivery_options,['delivery_options'],1,0.17310529993847013
+assistance checking the status of order <order_number>,track_order,['track_order'],1,0.13582399999722838
+how to speak to a live agent,contact_human_agent,['contact_human_agent'],1,0.18480789999011904
+i do not know how i could leave some feedback for a product,review,['review'],1,0.18199419998563826
+can i check theearly exit penalty,check_cancellation_fee,['check_cancellation_fee'],1,0.20402459998149425
+help locating my invoice <order_number>,check_invoice,['check_invoice'],1,0.19811619992833585
+"you are not helpful, can i speak with a person?",contact_human_agent,['contact_human_agent'],1,0.16513450001366436
+is it possible to chck when will my purchase arrive,delivery_period,['delivery_period'],1,0.16047530004289
+i want assistance purcahsing a few of your item,place_order,['place_order'],1,0.13624779996462166
+removing premium account,delete_account,['delete_account'],1,0.12913230003323406
+how do i get restitutions of money?,get_refund,['get_refund'],1,0.16426390002015978
+see cancellation charge,check_cancellation_fee,['check_cancellation_fee'],1,0.17240520007908344
+information about opening a freemium account,create_account,['create_account'],1,0.15646470000501722
+what do i need to do to talk to customer support?,contact_customer_service,['contact_customer_service'],1,0.14273159997537732
+need help seeing the eta of the purchase <order_number>,track_order,['track_order'],1,0.16371649992652237
+ned to leave my feedback about a product can i get some help,review,['review'],1,0.1320605999790132
+how do i remove some articles from purchase <order_number>,change_order,['change_order'],1,0.17961340001784265
+need help sending osme feedback for your services,review,['review'],1,0.1741305000614375
+can i check at what time i can call custoer assistance?,contact_customer_service,['contact_customer_service'],1,0.14548199996352196
+"i want to remove an item from order <order_number> , i need hepl",change_order,['change_order'],1,0.15735950006637722
+i don't know what to do to get my invoice from <person_name>,get_invoice,['get_invoice'],1,0.14414949994534254
+is it possible to check when will my parcel arrive?,delivery_period,['delivery_period'],1,0.13421669998206198
+help checking how soon can i expect the product,delivery_period,['delivery_period'],1,0.1592726999660954
+assistance reporting problems with signup,registration_problems,['registration_problems'],1,0.15903480001725256
+how do i chat with a fucking person?,contact_human_agent,['contact_human_agent'],1,0.19333100004587322
+i haveto get the invoice from <person_name> how can i do it,get_invoice,['get_invoice'],1,0.15361509996000677
+i want assistance to see the status of purchase <order_number>,track_order,['track_order'],1,0.17328019998967648
+i need assistance to unsubscribeto the company newsletter,newsletter_subscription,['newsletter_subscription'],1,0.1513109999941662
+i do not know what i have to do to get a refund,get_refund,['get_refund'],1,0.17447159998118877
+how can i subscribe to the newsletter?,newsletter_subscription,['newsletter_subscription'],1,0.21567449998110533
+assistance to receive reimbursements,get_refund,['check_refund_policy'],0,0.1671008999692276
+i need to file a complaint against your business,complaint,['complaint'],1,0.14331399998627603
+where do i lodge a complaint against your business?,complaint,['complaint'],1,0.17944430001080036
+i need assitance to find my bloody bill from <person_name>,check_invoice,['check_invoice'],1,0.1944433000171557
+i cannot unsubscribe to ur company newsletter,newsletter_subscription,['newsletter_subscription'],1,0.16243379993829876
+where could i file a damn claim against your business?,complaint,['complaint'],1,0.16495559993200004
+i want help seeing the current status of purchase <order_number>,track_order,['track_order'],1,0.14924379996955395
+question about the termination of my standard account,delete_account,['delete_account'],1,0.1442471999907866
+i want help informing of troubles with online payment,payment_issue,['payment_issue'],1,0.16962159995455295
+is it possible to remove the standardaccount?,delete_account,['delete_account'],1,0.19983729999512434
+help talking to customer assistance,contact_customer_service,['contact_customer_service'],1,0.18752140004653484
+information about a deliveryaddress change,change_shipping_address,['change_shipping_address'],1,0.2116158000426367
+order cancelation,cancel_order,['cancel_order'],1,0.14847589994315058
+modifying information on standard account,edit_account,['edit_account'],1,0.1291911998996511
+i do not know how i could download bill <order_number>,get_invoice,['get_invoice'],1,0.20881149999331683
+help chatting with an operator,contact_human_agent,['contact_human_agent'],1,0.159222700051032
+want help to sign up to your corpirate newsletter,newsletter_subscription,['newsletter_subscription'],1,0.17947259999345988
+can i look for invoice <order_number> ?,check_invoice,['check_invoice'],1,0.16040809999685735
+i don't know how to download my bill <order_number>,get_invoice,['get_invoice'],1,0.1655132999876514
+i want assistance to change the address,change_shipping_address,['change_shipping_address'],1,0.22295459988527
+i habe a problem with my pin retrieval,recover_password,['recover_password'],1,0.1616057000355795
+i need help to purchase several of your item,place_order,['place_order'],1,0.14359069999773055
+i have got to reset my account pwd,recover_password,['recover_password'],1,0.23090540000703186
+i donot know how to check order <order_number> status,track_order,['track_order'],1,0.19110499997623265
+help me to speak to somebody,contact_human_agent,['contact_human_agent'],1,0.1737164999358356
+wanna know about the delivery period,delivery_period,['delivery_period'],1,0.19961759995203465
+there are problems setting my secondary shipping address up,set_up_shipping_address,['set_up_shipping_address'],1,0.1796149000292644
+what do i have to do to speak to customer assistance?,contact_customer_service,['contact_customer_service'],1,0.14605290000326931
+i am experiencing a registration issue,registration_problems,['registration_problems'],1,0.13732149999123067
+i have got to set up a delivery address,set_up_shipping_address,['set_up_shipping_address'],1,0.14256379997823387
+"i need to talk with customer assistance, can you help me?",contact_customer_service,['contact_customer_service'],1,0.19071689993143082
+is it possible to use the gold profile?,switch_account,['switch_account'],1,0.12862790003418922
+where do i take a quick look at my bill <order_number> ?,check_invoice,['check_invoice'],1,0.15368900005705655
+i want to send my bloody feedback about your products,review,['review'],1,0.19932830007746816
+i need assistance to notify of problems with a sign-up,registration_problems,['registration_problems'],1,0.19097260001581162
+i do not know how i can inform of issues with online payment,payment_issue,['payment_issue'],1,0.14049120002891868
+where to inform of a fucking sign-up problem?,registration_problems,['registration_problems'],1,0.12679050001315773
+i want to submit my feeddback for your company,review,['review'],1,0.14403670001775026
+i don't know how i could change to the <account_type> account,switch_account,['switch_account'],1,0.14443139999639243
+help me to see your goddamn refund policy,check_refund_policy,['check_refund_policy'],1,0.2055635000579059
+update data on standard account,edit_account,['edit_account'],1,0.1443516000872478
+have a question about creating fucking <account_type> accounts,create_account,['create_account'],1,0.13112639996688813
+can you direct to me a human agent?,contact_human_agent,['contact_human_agent'],1,0.15343740000389516
+i don't know how i can see my invoices from <person_name>,check_invoice,['check_invoice'],1,0.157751000020653
+want help to report a trouble with payment,payment_issue,['payment_issue'],1,0.17572089994791895
+ihave an issue entering my shipping address,set_up_shipping_address,['change_shipping_address'],0,0.14803529996424913
+"i can't remember my account password, where to reset it?",recover_password,['recover_password'],1,0.1429722000611946
+i have an issue trying to correct my delivery address,change_shipping_address,['change_shipping_address'],1,0.18201739992946386
+i need assistance toacquire several products,place_order,['place_order'],1,0.12381699995603412
+"i need to see the cancellation fees , how to do it?",check_cancellation_fee,['check_cancellation_fee'],1,0.16301439993549138
+i odn't know how i can look for my invoice <order_number>,check_invoice,['check_invoice'],1,0.16902290005236864
+i have troubles trying to change my shipping address,change_shipping_address,['change_shipping_address'],1,0.20688119996339083
+i dont know what i need to do to remove the freemium account,delete_account,['delete_account'],1,0.14796319999732077
+i need help notifying of a problem with online payment,payment_issue,['payment_issue'],1,0.15455480001401156
+i need help unsubscribing from your newsletter,newsletter_subscription,['newsletter_subscription'],1,0.16784519993234426
+i cannot create a profile where to notify of signup issues,registration_problems,['registration_problems'],1,0.17403019999619573
+correct order <phone_number>,change_order,['change_order'],1,0.21774630004074425
+help me seeing your money back guarantee,check_refund_policy,['check_refund_policy'],1,0.206866699969396
+is it possible to retrieve my account pin?,recover_password,['recover_password'],1,0.16262070008087903
+how to see the methods for delivery,delivery_options,['delivery_options'],1,0.20276999997440726
+find information abou changing the address,change_shipping_address,['change_shipping_address'],1,0.15447489998769015
+i have a problem with creating a <account_category> account,create_account,['create_account'],1,0.14851099997758865
+how do i edit some of the details included on my account?,edit_account,['edit_account'],1,0.16839549993164837
+"i need to download the invoice <order_number> , how can i do it?",get_invoice,['get_invoice'],1,0.17961039999499917
+where to check at what time i can contact customer support,contact_customer_service,['contact_customer_service'],1,0.1519121000310406
+i want assistance earning some products,place_order,['place_order'],1,0.1349631999619305
+i do not know how to get in touch with customer assistance,contact_customer_service,['contact_customer_service'],1,0.13697769993450493
+i want help ordering something,place_order,['place_order'],1,0.1431212000316009
+i do not know how i can notify of errors with payment,payment_issue,['payment_issue'],1,0.13811219995841384
+can you help me submit feedback for a product?,review,['review'],1,0.13280320004560053
+i need assistance trackng purchase <order_number>,track_order,['track_order'],1,0.11399419989902526
+how to know if there are any updates on my reimbursement?,track_refund,['track_refund'],1,0.1665569000178948
+"i want to submit my new shipping address, how do i do it?",set_up_shipping_address,['set_up_shipping_address'],1,0.17091109999455512
+"i have got to shop a damn item, how to do it?",place_order,['place_order'],1,0.14820289995986968
+see the status of my newsletter subscription,newsletter_subscription,['newsletter_subscription'],1,0.1339280999964103
+i need to create a <account_type> account,create_account,['create_account'],1,0.1707159000216052
+help me lodge a customer reclamation against ur company,complaint,['complaint'],1,0.14613169990479946
+i want help requesting a reimbursement of moey,get_refund,['get_refund'],1,0.1752755999332294
+where do i check the cancellation penalties ?,check_cancellation_fee,['check_cancellation_fee'],1,0.16858229995705187
+how do i use the standard profile?,switch_account,['switch_account'],1,0.14942289993632585
+what do i have to do to chheck purchase <order_number> status,track_order,['track_order'],1,0.1699013999896124
+problem with the removal of a freemium account,delete_account,['delete_account'],1,0.1352678999537602
+wanna locate my bill <order_number> can i get some help,check_invoice,['check_invoice'],1,0.13548900000751019
+i do not know how i can change to the platinum account,switch_account,['switch_account'],1,0.14734069991391152
+i want help to earn some articles,place_order,['place_order'],1,0.16911740007344633
+i need help to check what shipment methods are there,delivery_options,['delivery_options'],1,0.24107950006145984
+how can i report troubles with online payment?,payment_issue,['payment_issue'],1,0.16181920003145933
+i dont know how i can cancel purchase <order_number>,cancel_order,['cancel_order'],1,0.12267119996249676
+i am trying to see the early exit penalties,check_cancellation_fee,['check_cancellation_fee'],1,0.15756859991233796
+wanna see purchase <order_number> status i need assistance,track_order,['track_order'],1,0.13065040006767958
+hwat do i have to do to see the early termination charges?,check_cancellation_fee,['check_cancellation_fee'],1,0.15942010004073381
+can ya help me to request a refund of my money,get_refund,['get_refund'],1,0.15396879997570068
+i want help calling customer support,contact_customer_service,['contact_customer_service'],1,0.15208420006092638
+need assistance to file a consumer cclaim,complaint,['complaint'],1,0.13399750005919486
+check at what time customer support available is,contact_customer_service,['contact_customer_service'],1,0.1521731000393629
+i do not know what to do to earn an item,place_order,['place_order'],1,0.14357079996261746
+i have to locate my damn bills from <person_name>,check_invoice,['check_invoice'],1,0.17291550000663847
+where can i see what shipping methods are available?,delivery_options,['delivery_options'],1,0.14736210007686168
+assistance seeing what shipment methods you offer,delivery_options,['delivery_options'],1,0.12505199993029237
+check at what time i can call customer service,contact_customer_service,['contact_customer_service'],1,0.11490040004719049
+want help canceling the subscription to the newslettef,newsletter_subscription,['newsletter_subscription'],1,0.12487339996732771
+ii need help downloading the invoices from <person_name>,get_invoice,['get_invoice'],1,0.1450234999647364
+i want help filing a damn customer claim against ur business,complaint,['complaint'],1,0.17007180000655353
+assistance to see when my order is going to arrive,delivery_period,['delivery_period'],1,0.14609499997459352
+what is the shpiping period?,delivery_period,['delivery_period'],1,0.1769560999237001
+could i swap an iem of order <order_number>,change_order,['change_order'],1,0.15904009994119406
+how do i see how long it takes for the item to arrive?,delivery_period,['delivery_period'],1,0.1591743000317365
+can i get my bill <order_number> ?,get_invoice,['get_invoice'],1,0.13735480001196265
+i need help sending soke feedback about a product,review,['review'],1,0.12758680002298206
+"i can't open a user , want help reporting a signup problem",registration_problems,['registration_problems'],1,0.16483830008655787
+i do not know what to do to talk to an assistant,contact_human_agent,['contact_human_agent'],1,0.12040100002195686
+i need help to see how long the shipment takes,delivery_period,['delivery_period'],1,0.10424020001664758
+what do i have to do to open a <account_category> account,create_account,['create_account'],1,0.11724109994247556
+could you help me modify the shipping address?,change_shipping_address,['change_shipping_address'],1,0.13858969998545945
+where can i check if there is anything enw on the refund?,track_refund,['check_refund_policy'],0,0.17683920008130372
+i want help to submit the new delivery address,set_up_shipping_address,['set_up_shipping_address'],1,0.13718730001710355
+how can i inform of an issue with payment?,payment_issue,['payment_issue'],1,0.13574569998309016
+could i see when will my article arrive?,delivery_period,['delivery_period'],1,0.20207119989208877
+where do i demand compensations?,get_refund,['get_refund'],1,0.1527007999829948
+can ya help me using the fucking <account_type> profile,switch_account,['switch_account'],1,0.13489310001023114
+could ya help mw check ur reimbursement policy,check_refund_policy,['check_refund_policy'],1,0.17526860011275858
+wanna see what shipment methods i can choose how do i do it,delivery_options,['delivery_options'],1,0.15879779995884746
+"the experience with you was too bad, make a bloody claim",complaint,['complaint'],1,0.1570655000396073
+i do not know how i can check your allowed payment options,check_payment_methods,['check_payment_methods'],1,0.20914269995409995
+i need assistance seeing how long refunds take,check_refund_policy,['check_refund_policy'],1,0.22942539991345257
+where can i locate my invoices from <person_name>,check_invoice,['get_invoice'],0,0.3311007999582216
+i'm waiting for a reimbursement of 1200dollars,track_refund,['track_refund'],1,0.16452430002391338
+i have got to switch to the <account_type> account,switch_account,['switch_account'],1,0.23708320001605898
+assistance speaking with someone,contact_human_agent,['contact_human_agent'],1,0.16679729998577386
+i want assistance downloading the bills from <person_name>,get_invoice,['get_invoice'],1,0.1646940999198705
+wanna use the gold profile how can i do it,switch_account,['switch_account'],1,0.1572165999095887
+is it possible to inform of an error with registrations,registration_problems,['registration_problems'],1,0.1640874999575317
+cancelling gold account,delete_account,['delete_account'],1,0.1736121999565512
+help me seeing what hours i can call customer support,contact_customer_service,['contact_customer_service'],1,0.24280760006513447
+i dont know how to change to the platinum account,switch_account,['switch_account'],1,0.1322665000334382
+i try to delete the <account_type> account,delete_account,['delete_account'],1,0.16880099999252707
+can you help me reporting a registration issue?,registration_problems,['registration_problems'],1,0.16337269998621196
+want help to inform of errors with signup,registration_problems,['registration_problems'],1,0.14309040002990514
+i have to speak to fucking ucstomer support,contact_customer_service,['contact_customer_service'],1,0.13515600003302097
+"i cannot pay, i want to notify of a trouble with payments",payment_issue,['payment_issue'],1,0.1425549000268802
+where to download my bill <order_number> ?,get_invoice,['get_invoice'],1,0.19305460003670305
+i do not know what i need to do to notify of sign-up issues,registration_problems,['registration_problems'],1,0.141899999929592
+i try to see what hours i can reach customer support,contact_customer_service,['contact_customer_service'],1,0.12514509994070977
+i have to see what hours customer support available is,contact_customer_service,['contact_customer_service'],1,0.14330200001131743
+support with my online registration,registration_problems,['registration_problems'],1,0.17982339998707175
+i need supports trying to update the shipping address,change_shipping_address,['change_shipping_address'],1,0.16266240004915744
+would it be possible to speak with customer support?,contact_customer_service,['contact_customer_service'],1,0.15203550003934652
+"i want to check the termination fee , help me",check_cancellation_fee,['check_cancellation_fee'],1,0.16521130001638085
+i have got to check what shipment options are available,delivery_options,['delivery_options'],1,0.1558530000038445
+i have to see the options for shipping,delivery_options,['delivery_options'],1,0.20248159999027848
+i don't know how to download my invoice <order_number>,get_invoice,['get_invoice'],1,0.2036155000096187
+i need assistance to lodge a fucking consumer reclamation,complaint,['complaint'],1,0.22081720002461225
+i need help informing of troubles with online payment,payment_issue,['payment_issue'],1,0.2083983999909833
+is there an address to leave feedback for ur sevrices,review,['review'],1,0.1585598000092432
+show me invoice <order_number>,check_invoice,['check_invoice'],1,0.1752078999998048
+can you help me to report issues with registrations?,registration_problems,['registration_problems'],1,0.17546660010702908
+"i would like to call customer service, how to do it?",contact_customer_service,['contact_customer_service'],1,0.20348080003168434
+want assistance to see how soon can i expect the shipment,delivery_period,['delivery_period'],1,0.17764849995728582
+how to see the options for shipping?,delivery_options,['delivery_options'],1,0.1373608000576496
+i dont know how to file a consumer reclamation,complaint,['complaint'],1,0.13113879994489253
+help me retrieve the key of my account,recover_password,['recover_password'],1,0.13762190006673336
+i cannot find the early termination charges,check_cancellation_fee,['check_cancellation_fee'],1,0.19450799992773682
+modify information on pro acfount,edit_account,['edit_account'],1,0.21856549999210984
+there is an issue modifying my address,change_shipping_address,['change_shipping_address'],1,0.17124329996295273
+what do i need to do to cancell a <account_category> account?,delete_account,['delete_account'],1,0.1683089000871405
+can i restore my user pwd?,recover_password,['recover_password'],1,0.1530953999608755
+i do not know how i can download the bill from <person_name>,get_invoice,['get_invoice'],1,0.17629209998995066
+i want assistance seeing when my parcel is gonna arrive,delivery_period,['delivery_period'],1,0.1721731999423355
+i don't know what i need to do to enter the shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.22695670009125024
+uhave a free number to speak to customer service,contact_customer_service,['contact_customer_service'],1,0.17054099997039884
+is it possible to see the cancellation fees?,check_cancellation_fee,['check_cancellation_fee'],1,0.18703179992735386
+i try to see at what time customer support available is,contact_customer_service,['contact_customer_service'],1,0.182413800037466
+i don't know how to speak to a human agent,contact_human_agent,['contact_human_agent'],1,0.18820370000321418
+need to speak with somebody,contact_human_agent,['contact_human_agent'],1,0.2197126999963075
+i need assistance entering a secondary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.20762340002693236
+is it possible to earn an article?,place_order,['place_order'],1,0.17450079997070134
+new platinum account,create_account,['create_account'],1,0.1830080000218004
+i want assistance earning a few of your product,place_order,['place_order'],1,0.14696690009441227
+i want to contact an agent,contact_human_agent,['contact_human_agent'],1,0.15083059994503856
+i haveerrors entering my new shipping address,set_up_shipping_address,['change_shipping_address'],0,0.2102089999243617
+i have got to see the early exit fee,check_cancellation_fee,['check_cancellation_fee'],1,0.18428759998641908
+problems with <account_type> account deletions,delete_account,['delete_account'],1,0.2271517999470234
+i need information about the removal of a gold account,delete_account,['delete_account'],1,0.1503046000143513
+i have a problem with the termination of my <account_category> account,delete_account,['delete_account'],1,0.1780877000419423
+want assistance entering a seconxary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.19258519995491952
+"i want to set up a secondary delivery address, how to do it?",set_up_shipping_address,['set_up_shipping_address'],1,0.15095859998837113
+i wantassistance trying to update my address,change_shipping_address,['change_shipping_address'],1,0.22285780007950962
+wanna locate the ivoice from <person_name> can i get some help,check_invoice,['check_invoice'],1,0.16721240000333637
+can you shlw me the termination charges?,check_cancellation_fee,['check_cancellation_fee'],1,0.15203190001193434
+how to update the info on my user profile?,edit_account,['edit_account'],1,0.23846250004135072
+i cannot afford order <order_number>,cancel_order,['change_order'],0,0.18417370005045086
+what do i have to do to notify of a registration problem,registration_problems,['registration_problems'],1,0.2579777999781072
+editing standard account,edit_account,['edit_account'],1,0.15882969996891916
+help me see when will myarticle arrive,delivery_period,['delivery_period'],1,0.1731850999640301
+i want assistance seeing the methods for shipment,delivery_options,['delivery_options'],1,0.2132247999543324
+i dont know what to do to fgile a consumer claim,complaint,['complaint'],1,0.19073910010047257
+want help to check your damn money back guarantee,check_refund_policy,['check_refund_policy'],1,0.19648040004540235
+where to recover the pass og my user account,recover_password,['recover_password'],1,0.14468570007011294
+i have a question about opening a premium account,create_account,['create_account'],1,0.15048130007926375
+i want help talking with a person,contact_human_agent,['contact_human_agent'],1,0.15636739996261895
+i'm trying to inform of an issue with payments,payment_issue,['payment_issue'],1,0.2008034000173211
+would it be possible to retrieve my profile access key?,recover_password,['recover_password'],1,0.18236149998847395
+inform of registration problems,registration_problems,['registration_problems'],1,0.1607267000945285
+look for bill frommr. smith,check_invoice,['check_invoice'],1,0.18605260003823787
+where do i check the eta of purchase <order_number>,track_order,['track_order'],1,0.15536570001859218
+customer service e-mail,contact_customer_service,['contact_customer_service'],1,0.1561313000274822
+how do i chat with an operator?,contact_human_agent,['contact_human_agent'],1,0.1467610999243334
+help receiving reinbursements of my money,get_refund,['get_refund'],1,0.15742559998761863
+help me obtain a reimbursement,get_refund,['check_refund_policy'],0,0.1846447999123484
+i need help purchasing several of your product,place_order,['place_order'],1,0.15348429989535362
+where to file a consumer complaint,complaint,['complaint'],1,0.13496820000000298
+where can i get information about the lost pin code?,recover_password,['recover_password'],1,0.16703130002133548
+cancellation penalty,check_cancellation_fee,['check_cancellation_fee'],1,0.17974679998587817
+what do i need to do to reset my profile pwd,recover_password,['recover_password'],1,0.1366101000458002
+i don't know what to do to find my invoice from <person_name>,check_invoice,['get_invoice'],0,0.14681360009126365
+i do not know how i ca cancel order <order_number>,cancel_order,['cancel_order'],1,0.14737500005867332
+i have to inform of a signup issue,registration_problems,['registration_problems'],1,0.21579629997722805
+can you help me checking the cancellation fees?,check_cancellation_fee,['check_cancellation_fee'],1,0.14770700002554804
+trouble setting up my new delivery address,set_up_shipping_address,['change_shipping_address'],0,0.153552700066939
+i have got ot use the freemium account how could i do it,switch_account,['switch_account'],1,0.1674743000185117
+shop several articles,place_order,['place_order'],1,0.17047129990532994
+where can i see the status of the restitution?,track_refund,['track_refund'],1,0.1705970000475645
+i don't know what to do to contact customer assistance,contact_customer_service,['contact_customer_service'],1,0.16988750000018626
+i try to niform of issues with a signup,registration_problems,['registration_problems'],1,0.2047585000982508
+i have to speak to an human agent,contact_human_agent,['contact_human_agent'],1,0.14638189994730055
+where can i get information about changing the address?,change_shipping_address,['change_shipping_address'],1,0.21433450002223253
+modify purchase <order_number>,change_order,['change_order'],1,0.1863578000338748
+where to check how soon can i expect my product ?,delivery_period,['delivery_period'],1,0.16882969997823238
+can you help me file a customer claim?,complaint,['complaint'],1,0.1639289999147877
+changing details on platinum account,edit_account,['edit_account'],1,0.21566380001604557
+i do not know how i can enter a different shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.1898336000740528
+need to add some goddamn articles to order <order_number>,change_order,['change_order'],1,0.19485830003395677
+can i cancel my subscription to your corporate newsletter?,newsletter_subscription,['newsletter_subscription'],1,0.23156079999171197
+help to delete some itmes from purchase <order_number>,change_order,['change_order'],1,0.14679150003939867
+i do not know what to do to create a gold account,create_account,['create_account'],1,0.18035130004864186
+how can i use the <account_category> account?,switch_account,['switch_account'],1,0.20261999999638647
+need assistance seeing what shipping methods i have,delivery_options,['delivery_options'],1,0.22925739991478622
+could i check if there is anything new on the compensation?,track_refund,['track_refund'],1,0.21021779999136925
+"i have to set my new delivery address up, i need assistance",set_up_shipping_address,['set_up_shipping_address'],1,0.1896592000266537
+what do i need to do to send some feedback,review,['review'],1,0.20909200003370643
+problems setting the shipping address up,set_up_shipping_address,['change_shipping_address'],0,0.175001599942334
+where do i check the early termination penalty?,check_cancellation_fee,['check_cancellation_fee'],1,0.18517299997620285
+i want help to obtain a reimbursement,get_refund,['get_refund'],1,0.21014400001149625
+i dont know what i need to do to find ibll <order_number>,check_invoice,['check_invoice'],1,0.18579200003296137
+ya have a method to send feedback,review,['review'],1,0.21199009998235852
+can you send me my damn invoice from <person_name> ?,get_invoice,['get_invoice'],1,0.15520309994462878
+is it possible to speak with an agent,contact_human_agent,['contact_human_agent'],1,0.15853639994747937
+is there an e-mail to submit some feedback for a product,review,['review'],1,0.2357432999415323
+need help to edit order <order_number>,change_order,['change_order'],1,0.1833702001022175
+i cant pay help informing of issues with payment,payment_issue,['payment_issue'],1,0.15107599995099008
+assistance with hcanging order <order_number>,change_order,['change_order'],1,0.13941439997870475
+want help ot write a review for a service,review,['review'],1,0.15973179996944964
+how could i use the gold profile?,switch_account,['switch_account'],1,0.16537639999296516
+i want help checking when will my article arrive,delivery_period,['delivery_period'],1,0.145462799933739
+"i would like to locate my bill <order_number> , can you help me?",check_invoice,['check_invoice'],1,0.1560827000066638
+i want help requesting refunds,get_refund,['get_refund'],1,0.1428771000355482
+i want assistance to inform of problems with payment,payment_issue,['payment_issue'],1,0.1390621999744326
+can i see the cancellation fees,check_cancellation_fee,['check_cancellation_fee'],1,0.22535089997109026
+could ya help me cancel the <account_category> account,delete_account,['delete_account'],1,0.14898930001072586
+i need to make a claim against your company,complaint,['complaint'],1,0.15270620002411306
+need to swap some products of purchase <order_number>,change_order,['change_order'],1,0.16210509999655187
+can you help me get my invoice <order_number> ?,get_invoice,['get_invoice'],1,0.16827849997207522
+i do not know how i can open another damn <account_type> account,create_account,['create_account'],1,0.15762950002681464
+i need assistance closing a freemium account,delete_account,['delete_account'],1,0.43160350003745407
+how do i check what shipment options you offer?,delivery_options,['delivery_options'],1,0.15380879992153496
+i cannot set up my secondary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.19638059998396784
+where can i check the eta of the order <order_number>,track_order,['track_order'],1,0.1968578000087291
+removing platinum account,delete_account,['delete_account'],1,0.1527280000736937
+i want help notifying of a signup problem,registration_problems,['registration_problems'],1,0.16137770004570484
+how can i subscribe to the corporate newsletter?,newsletter_subscription,['newsletter_subscription'],1,0.19313370005693287
+i need to retrieve my pin,recover_password,['recover_password'],1,0.1773537000408396
+is there a method to send some feedback about your products?,review,['review'],1,0.2062762000132352
+need to modify the bloody info on my user could uhelp me,edit_account,['edit_account'],1,0.14688190002925694
+how can i see how long it takes for the package to arrive?,delivery_period,['delivery_period'],1,0.19119359995238483
+ineed help adding an item to order <order_number>,change_order,['change_order'],1,0.15342620003502816
+problem with adding some articles to order <order_number>,change_order,['change_order'],1,0.19374619994778186
+purchase several of your product,place_order,['place_order'],1,0.24999339994974434
+what do i have to do to track the refund?,track_refund,['check_refund_policy'],0,0.1215737999882549
+could you help me inform of a problem with registrations?,registration_problems,['registration_problems'],1,0.157224899972789
+"i want to write a comment for your products, how do i do it?",review,['review'],1,0.18000210006721318
+how can i see purchase <order_number> current status?,track_order,['track_order'],1,0.17266559996642172
+help buying some of your product,place_order,['place_order'],1,0.1763228999916464
+i do not know how to see the accepted payment methods,check_payment_methods,['check_payment_methods'],1,0.20772589999251068
+help to talk with a person,contact_human_agent,['contact_human_agent'],1,0.1941924000857398
+i don't know what i have to do to remove the <account_type> account,delete_account,['delete_account'],1,0.17637709993869066
+i have to lodge a consumer claim against ur ocmpany,complaint,['complaint'],1,0.2155593999195844
+do uhave a toll-free number to talk to customer assistance,contact_customer_service,['contact_customer_service'],1,0.1524772000266239
+i do not know what i nded to do to edit my delivery address,change_shipping_address,['change_shipping_address'],1,0.1781804000493139
+iw it possible to get in touch with customer support,contact_customer_service,['contact_customer_service'],1,0.17451359995175153
+is it possible to see purchase <order_number> current status,track_order,['track_order'],1,0.17329439998138696
+i need help seeing how soon can i expect my parcel,delivery_period,['delivery_period'],1,0.1556247000116855
+"i lost bill <order_number> , could you find it for me?",check_invoice,['check_invoice'],1,0.16891809995286167
+earn a few of your product,place_order,['place_order'],1,0.2595121000194922
+can i edit my delivery address?,change_shipping_address,['change_shipping_address'],1,0.17739019996952266
+there are issues setting up a secondary shipping address,set_up_shipping_address,['set_up_shipping_address'],1,0.19414209993556142
+problem with standard account removals,delete_account,['delete_account'],1,0.24264539999421686
+"i have got to see the methods for shipment, how do i do it?",delivery_options,['delivery_options'],1,0.23940150009002537
+ya have a method to send a comment about a product,review,['review'],1,0.18552830000407994
+how do i check when my shipment is going to arrive?,delivery_period,['delivery_period'],1,0.2088268999941647
+what hours can i call customer service?,contact_customer_service,['contact_customer_service'],1,0.20745950005948544
+where could i inform of problems with online payments,payment_issue,['payment_issue'],1,0.19695460004732013
+i have to check when my item is gonnaarrive help me,delivery_period,['delivery_period'],1,0.21173239999916404
+i don't know what i have to do to change to the pro account,switch_account,['switch_account'],1,0.16966409992892295
+i want help to use the fucking premium account,switch_account,['switch_account'],1,0.18823010008782148
+i need to create a <account_category> account for my fiance,create_account,['create_account'],1,0.22558690002188087
+what do i have to do to contact an agent,contact_human_agent,['contact_human_agent'],1,0.18371690006460994
+how to check at what time i can contact customer service?,contact_customer_service,['contact_customer_service'],1,0.21467769995797426
+informing of registration error,registration_problems,['registration_problems'],1,0.19529040006455034
+i have lost my bill from <person_name> find it for me,check_invoice,['check_invoice'],1,0.19611920008901507
+"you aren't helpful at all, direct to me a damn assistant",contact_human_agent,['contact_human_agent'],1,0.219751900061965
+is it possible to edit the bloody deliveryaddress,change_shipping_address,['change_shipping_address'],1,0.1928309000795707
+where to lodge a complaint against your business?,complaint,['complaint'],1,0.16097179998178035
+i tr to file a consumer complaint against ur organization,complaint,['complaint'],1,0.20792459999211133
+can you help me seeing when my article is going to arrive?,delivery_period,['delivery_period'],1,0.1593115000287071
+open pro cacount for wife,create_account,['create_account'],1,0.2621233999961987
+could you help me to send my feedback for your products?,review,['review'],1,0.255754700046964
+i have to recover the key of my user account,recover_password,['recover_password'],1,0.19595939991995692
+want help to see how long it takes fo the article to arrive,delivery_period,['delivery_period'],1,0.2550368000520393
+i have to see how soon can i expect my item ohw can i do it,delivery_period,['delivery_period'],1,0.20971019996795803
+i am trying to talk to somebody,contact_human_agent,['contact_human_agent'],1,0.1854450999526307
+i need to ask fot refunds of money,get_refund,['get_refund'],1,0.21579809999093413
+i have got to download the invoice from <person_name>,get_invoice,['get_invoice'],1,0.2367769000120461
+i have got to give a quick look at bill <order_number>,check_invoice,['check_invoice'],1,0.1947258000727743
+want help to talk to someone,contact_human_agent,['contact_human_agent'],1,0.23805180005729198
+help me to check the early exit charge,check_cancellation_fee,['check_cancellation_fee'],1,0.22845529997721314
+i don't know what to do to check the termination fee,check_cancellation_fee,['check_cancellation_fee'],1,0.26608060009311885
+where can i inform of a damn sign-up issue?,registration_problems,['registration_problems'],1,0.23897730000317097
+need assistance to submit my feedback for ur services,review,['review'],1,0.16946180001832545
+i try to chrck the current status of order <order_number>,track_order,['track_order'],1,0.19506739999633282
+want help seeing what delivery options are there,delivery_options,['delivery_options'],1,0.18901550001464784
+i do not know hgow to remove the standard account,delete_account,['delete_account'],1,0.22309089999180287
+i am trying to receive a compensation,get_refund,['track_refund'],0,0.2081078999908641
+help me to lodge a consumer claim,complaint,['complaint'],1,0.1743700000224635
+have a question about opening <account_type> accounts,create_account,['create_account'],1,0.24735489999875426
+help me use the <account_type> profile,switch_account,['switch_account'],1,0.2460881998995319
+modifying info on <account_category> account,edit_account,['edit_account'],1,0.20290499995462596
+need assistance to see when my item is going to arrive,delivery_period,['delivery_period'],1,0.2162765999091789
+"i expect a refund of <currency_symbol> <refund_amount> , has it been processed?",track_refund,['track_refund'],1,0.2296638999832794
+i want assistance using tghe fucking <account_category> account,switch_account,['switch_account'],1,0.16569789999630302
+want help to deletd a damn article from order <order_number>,change_order,['change_order'],1,0.1574274000013247
+can uhelp me to locate order <order_number>,track_order,['change_order'],0,0.22524659999180585
+i try to send my feedback about a product,review,['review'],1,0.1766407999675721
+open standard account for wife,create_account,['create_account'],1,0.1850763000547886
+i want heop to recover my pass,recover_password,['recover_password'],1,0.2329355999827385
+wanna find the invoices from <person_name> how can i do it,check_invoice,['get_invoice'],0,0.20420360006392002
+what do i need to do to see the eta of purchase <order_number> ?,track_order,['track_order'],1,0.1753628000151366
+i have got to look for my fucking invoices from <person_name>,check_invoice,['get_invoice'],0,0.21909640007652342
+opening new gold account for daughter,create_account,['create_account'],1,0.2062337000388652
+could you help me see what methods for delivery are there?,delivery_options,['delivery_options'],1,0.1621070000110194
+how can i submit some feedback forur services,review,['review'],1,0.15953559998888522
+want help canceling the corporate newsletter subscription,newsletter_subscription,['newsletter_subscription'],1,0.220523800002411
+how could i see the payment methods?,check_payment_methods,['check_payment_methods'],1,0.21795239998027682
+can uhelp me downloading my bils from <person_name>,get_invoice,['get_invoice'],1,0.19310709997080266
+"i no longer need the user, can i remove it?",delete_account,['delete_account'],1,0.23997999995481223
+need help informing of signup issues,registration_problems,['registration_problems'],1,0.21061790001112968
+where can i sign up to the corporate newsletter?,newsletter_subscription,['newsletter_subscription'],1,0.24806350003927946
+i try to inform of troubles with payment,payment_issue,['payment_issue'],1,0.25549180002417415
+how to check the current status of the reimbursement?,track_refund,['track_refund'],1,0.22687600005883723
+assistance to check hw soon can i expect the order,delivery_period,['delivery_period'],1,0.1780817999970168
+i have to unsubscribe from your newsletter,newsletter_subscription,['newsletter_subscription'],1,0.22030550008639693
+i do not know how i could locate my bill from <person_name>,check_invoice,['check_invoice'],1,0.16733929992187768
+i need assistance with canceling order <order_number>,cancel_order,['cancel_order'],1,0.22112540004309267
+can you help me checking when my order is going to arrive?,delivery_period,['delivery_period'],1,0.17411179991904646
+issues setting a secondary shipping address up,set_up_shipping_address,['set_up_shipping_address'],1,0.2401919000549242
+there is an issue setting up the secondary delivery address,set_up_shipping_address,['set_up_shipping_address'],1,0.17704129999037832
+can ya tell me about modiyfing my address,change_shipping_address,['change_shipping_address'],1,0.1890125999925658
+can yaa help me talking with a live agent,contact_human_agent,['contact_human_agent'],1,0.2243097999598831
+assistance acquiring a few of ur item,place_order,['place_order'],1,0.1837766000535339
+i want assistance to talk with an agent,contact_human_agent,['contact_human_agent'],1,0.1908402000553906
+i have got to send some feedback for a product,review,['review'],1,0.32729249994736165
+i do not know what i need to do to close a platinum account,delete_account,['delete_account'],1,0.21489189995918423
+reset my pwd,recover_password,['recover_password'],1,0.21165559999644756
+how can i lodge a customer claim?,complaint,['complaint'],1,0.1869981000199914
+"i submitted a wrong address, edit it",change_shipping_address,['change_shipping_address'],1,0.20479009998962283
+help me seeing what hours customer assistance available is,contact_customer_service,['contact_customer_service'],1,0.26877850003074855
+do ya deliver to <delivery_country>,delivery_options,['delivery_options'],1,0.1917797999922186
+where to know if there are any updates on the refund?,track_refund,['track_refund'],1,0.16970760002732277
+what do i need to do to use the premium profile,switch_account,['switch_account'],1,0.23083079990465194
+i have to locate purchase <order_number> i need assistance,track_order,['track_order'],1,0.1545412999112159
+help me see in what cases can i request a reimbursement,check_refund_policy,['check_refund_policy'],1,0.1757984000723809
+delete <account_category> account,delete_account,['delete_account'],1,0.18821589997969568
+there is a problem entering the new delivery address,set_up_shipping_address,['change_shipping_address'],0,0.20825639995746315
+i try to check what shipment methods i have,delivery_options,['delivery_options'],1,0.17295150004792958
+need help reporting errors with registratons,registration_problems,['registration_problems'],1,0.1844474000390619
+i need assistance ordering some of your article,place_order,['place_order'],1,0.21468229999300092
+i don't know what to do to chat with somebody,contact_human_agent,['contact_human_agent'],1,0.2603499999968335
+can i leave feedback about a servic?,review,['review'],1,0.20386300003156066
+need help to file an customer claim against ur organization,complaint,['complaint'],1,0.19664659991394728
+notifying of trouble with payment,payment_issue,['payment_issue'],1,0.20472080004401505
+i need help to cancel the corporate newsletter subscription,newsletter_subscription,['newsletter_subscription'],1,0.27234520006459206
+need to add several products to purchase <order_number>,change_order,['change_order'],1,0.2565747000044212
+want assistance checking my refund current status,track_refund,['track_refund'],1,0.20711419999133795
+want help to report a trouble with online payment,payment_issue,['payment_issue'],1,0.20788280002307147
+"i want to see how soon can i expect the order, how to do it?",delivery_period,['delivery_period'],1,0.2181406000163406
+assistance obtaining a refund,get_refund,['get_refund'],1,0.2286733000073582
+want assistance leavingmy feedback for a service,review,['review'],1,0.2112852999707684
+how to see how long it takes for my shipment to arrive?,delivery_period,['delivery_period'],1,0.18475849996320903
+"i have got to receive your company newsletter, how to do it?",newsletter_subscription,['newsletter_subscription'],1,0.2269457000074908
+can you help me writing a review for your company?,review,['review'],1,0.2659649000270292
+i do not know what i have to do to close a <account_type> account,delete_account,['delete_account'],1,0.19771510001737624
+find information about the cancellation of my <account_type> account,delete_account,['delete_account'],1,0.19833639997523278
+errors updating shipping address,change_shipping_address,['change_shipping_address'],1,0.2288784000556916
+i call to check how long it takes for the purchase to arrive,delivery_period,['delivery_period'],1,0.15746440005023032

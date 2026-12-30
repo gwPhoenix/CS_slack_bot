@@ -1,0 +1,8 @@
+﻿[입력] C:\Users\Admin\Desktop\1인 프로젝트\slack_bot_workspace\_data\processing_01_before\jira_b\jira 티켓 분류용 데이터셋.csv / 26,872행
+[정리] 비쇼핑몰(금융/은행 등) 노이즈 제거: 24,635 ->>> 22,495행
+[정리] 빈 문장 제거: 0행
+[정리] 같은 문장에 다른 intent: 0행 제거
+[정리] 중복 제거: 22,495 ->>> 21,970 (총 4,902행 감소)
+[분포] category 11종 / intent 27종 / department 11종
+
+[저장 완료] C:\Users\Admin\Desktop\1인 프로젝트\slack_bot_workspace\_data\processing_03_after\jira_a\jira_clean.csv (총 21,970행)
